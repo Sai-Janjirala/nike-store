@@ -1,16 +1,95 @@
-# React + Vite
+# 👟 Nike Store – React UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, Nike-inspired single-page e-commerce interface built using React. This project focuses on clean UI design and dynamic product categorization, allowing users to filter and explore products seamlessly.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+* 🛍️ Product listing with clean UI
+* 🎯 Category-based product filtering
+* ⚡ Dynamic rendering using React state
+* 📱 Responsive design for different screen sizes
+* 🎨 Minimal and modern UI inspired by Nike
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Frontend:** React.js
+* **Styling:** CSS / Tailwind CSS
+* **State Management:** React Hooks (useState)
+
+---
+
+## 🧠 How It Works
+
+1. Products are displayed in a single-page layout
+2. Users can select categories to filter products
+3. React state updates dynamically to show relevant items
+4. UI updates instantly without page reload
+
+---
+
+## 📁 Project Structure
+
+```id="p2k91x"
+├── components
+├── assets
+├── App.js
+├── index.js
+```
+
+---
+
+## ⚡ Getting Started
+
+### 1. Clone the repository
+
+```bash id="c1m82n"
+git clone <your-repo-link>
+cd nike-store
+```
+
+### 2. Install dependencies
+
+```bash id="r4t73q"
+npm install
+```
+
+### 3. Run the app
+
+```bash id="v9z62p"
+npm start
+```
+
+---
+
+## 🎨 Design Focus
+
+This project emphasizes:
+
+* Clean layout and spacing
+* Smooth user experience
+* Simple yet effective product filtering
+* Modern UI inspired by real-world e-commerce platforms
+
+---
+
+## 🔮 Future Improvements
+
+* 🛒 Add to cart functionality
+* 🔍 Search bar for products
+* 🧾 Product detail page
+* ❤️ Wishlist feature
+* Animations and transitions
+
+---
+
+## 🤝 Conclusion
+
+This project demonstrates building a responsive and interactive UI using React, with a focus on simplicity and usability.
+
+---
+
+⭐ If you like this project, give it a star!
